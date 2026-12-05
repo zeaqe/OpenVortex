@@ -58,7 +58,7 @@
 - [x] **Dukungan Penuh Seri IGNIX V2:** Pengaturan DPI, *polling rate*, *debounce*, pemetaan tombol, dan pembacaan konfigurasi aktif.
 - [ ] **Verifikasi Seri IGNIX V1 & LUMI:** Penambahan deteksi otomatis untuk generasi pertama dan seri LUMI.
 - [ ] **Dukungan Seri INNO (Nordic Engine):** Integrasi protokol baru untuk seri INNO X2 / X3 / X3 Pro (termasuk opsi 8K *polling rate*).
-- [ ] **⌨️ Modul Pengaturan Keyboard *(Tahap Riset)*:** Penambahan fitur pengaturan *key remapping*, *FN layer*, *debounce*, dan *macro* untuk keyboard mekanikal VortexSeries via USB OTG.
+- [ ] **Modul Pengaturan Keyboard *(Tahap Riset)*:** Penambahan fitur pengaturan *key remapping*, *FN layer*, *debounce*, dan *macro* untuk keyboard mekanikal VortexSeries via USB OTG.
 - [ ] **Ekspor & Impor Profil:** Simpan dan pulihkan cadangan pengaturan perangkat dalam format `.json`.
 
 ---
